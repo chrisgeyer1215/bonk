@@ -4,7 +4,7 @@ import (
 	"encoding/base64"
 	"sync"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // Response represents an intercepted network response.

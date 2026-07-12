@@ -8,8 +8,8 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/joakimcarlsson/bonk/proto"
-	"github.com/joakimcarlsson/bonk/transport"
+	"github.com/chrisgeyer1215/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/transport"
 )
 
 // Conn manages CDP communication over a transport.

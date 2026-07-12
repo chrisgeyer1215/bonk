@@ -3,7 +3,7 @@ package bonk
 import (
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // Click scrolls the element into view and clicks it.

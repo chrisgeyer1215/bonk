@@ -1,7 +1,7 @@
 site_name: bonk
-site_url: https://joakimcarlsson.github.io/bonk
-repo_url: https://github.com/joakimcarlsson/bonk
-repo_name: joakimcarlsson/bonk
+site_url: https://chrisgeyer1215.github.io/bonk
+repo_url: https://github.com/chrisgeyer1215/bonk
+repo_name: chrisgeyer1215/bonk
 
 theme:
   name: material

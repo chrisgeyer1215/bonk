@@ -5,7 +5,7 @@ import (
 	"sync/atomic"
 	"testing"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func TestPoolDo(t *testing.T) {

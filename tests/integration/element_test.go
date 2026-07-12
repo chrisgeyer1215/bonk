@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func TestQuery(t *testing.T) {

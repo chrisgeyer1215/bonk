@@ -6,8 +6,8 @@ import (
 	"log"
 	"os"
 
-	"github.com/joakimcarlsson/bonk/internal/gen"
-	"github.com/joakimcarlsson/bonk/internal/pdl"
+	"github.com/chrisgeyer1215/bonk/internal/gen"
+	"github.com/chrisgeyer1215/bonk/internal/pdl"
 )
 
 func main() {
@@ -24,7 +24,7 @@ func main() {
 		)
 		modulePath = flag.String(
 			"module",
-			"github.com/joakimcarlsson/bonk",
+			"github.com/chrisgeyer1215/bonk",
 			"Go module path",
 		)
 	)

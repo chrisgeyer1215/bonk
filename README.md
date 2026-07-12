@@ -1,12 +1,12 @@
 # bonk
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/joakimcarlsson/bonk.svg)](https://pkg.go.dev/github.com/joakimcarlsson/bonk)
-[![Go Report Card](https://goreportcard.com/badge/github.com/joakimcarlsson/bonk)](https://goreportcard.com/report/github.com/joakimcarlsson/bonk)
-[![codecov](https://codecov.io/gh/joakimcarlsson/bonk/graph/badge.svg)](https://codecov.io/gh/joakimcarlsson/bonk)
+[![Go Reference](https://pkg.go.dev/badge/github.com/chrisgeyer1215/bonk.svg)](https://pkg.go.dev/github.com/chrisgeyer1215/bonk)
+[![Go Report Card](https://goreportcard.com/badge/github.com/chrisgeyer1215/bonk)](https://goreportcard.com/report/github.com/chrisgeyer1215/bonk)
+[![codecov](https://codecov.io/gh/chrisgeyer1215/bonk/graph/badge.svg)](https://codecov.io/gh/chrisgeyer1215/bonk)
 
 A fast, stealth-first browser automation library for Go. Direct Chrome DevTools Protocol over WebSocket — no WebDriver, no relay, no detection.
 
-[Documentation](https://joakimcarlsson.github.io/bonk)
+[Documentation](https://chrisgeyer1215.github.io/bonk)
 
 ## Features
 
@@ -24,7 +24,7 @@ A fast, stealth-first browser automation library for Go. Direct Chrome DevTools 
 ## Installation
 
 ```bash
-go get github.com/joakimcarlsson/bonk
+go get github.com/chrisgeyer1215/bonk
 ```
 
 ## Quick Start
@@ -36,7 +36,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func main() {

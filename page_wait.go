@@ -7,7 +7,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // WaitForLoadState waits for the page to reach the specified load

@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func TestEmulateIPhone15(t *testing.T) {

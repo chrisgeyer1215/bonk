@@ -3,7 +3,7 @@ package bonk
 import (
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // Mouse provides low-level mouse control on a page.

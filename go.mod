@@ -1,4 +1,4 @@
-module github.com/joakimcarlsson/bonk
+module github.com/chrisgeyer1215/bonk
 
 go 1.26.0
 

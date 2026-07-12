@@ -1,7 +1,7 @@
 package bonk
 
 import (
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // Cookie represents a browser cookie.

@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func main() {
