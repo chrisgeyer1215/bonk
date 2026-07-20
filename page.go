@@ -6,8 +6,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
-	"github.com/joakimcarlsson/bonk/rpc"
+	"github.com/chrisgeyer1215/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/rpc"
 )
 
 type domainState struct {

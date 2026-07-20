@@ -5,7 +5,7 @@ bonkmcp is an [MCP](https://modelcontextprotocol.io/) server that exposes bonk's
 ## Install
 
 ```bash
-go install github.com/joakimcarlsson/bonk/cmd/bonkmcp@latest
+go install github.com/chrisgeyer1215/bonk/cmd/bonkmcp@latest
 ```
 
 ## Usage with Claude Code

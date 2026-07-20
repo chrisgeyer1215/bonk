@@ -10,7 +10,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // EventType identifies a page event.

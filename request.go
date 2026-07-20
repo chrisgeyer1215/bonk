@@ -3,7 +3,7 @@ package bonk
 import (
 	"sync"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // Request represents an intercepted network request.

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"text/template"
 
-	"github.com/joakimcarlsson/bonk/internal/pdl"
+	"github.com/chrisgeyer1215/bonk/internal/pdl"
 )
 
 // TemplateFuncs returns the template function map used by all templates.

@@ -6,7 +6,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 // NavigateWait specifies when navigation is considered complete.

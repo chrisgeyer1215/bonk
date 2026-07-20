@@ -9,9 +9,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
-	"github.com/joakimcarlsson/bonk/rpc"
-	"github.com/joakimcarlsson/bonk/transport"
+	"github.com/chrisgeyer1215/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/rpc"
+	"github.com/chrisgeyer1215/bonk/transport"
 )
 
 // Browser represents a running Chrome instance.

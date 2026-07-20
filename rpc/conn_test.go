@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/joakimcarlsson/bonk/proto"
+	"github.com/chrisgeyer1215/bonk/proto"
 )
 
 type mockTransport struct {

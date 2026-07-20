@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 	mcpgo "github.com/mark3labs/mcp-go/mcp"
 )
 
@@ -52,6 +52,7 @@ type Session struct {
 	cfg       sessionConfig
 	routes    map[string]func()
 	overlays  map[string]*bonk.Locator
+	snapshots map[string][]*bonk.AXNode
 }
 
 // NewSession creates a new session with the given options.
@@ -61,10 +62,11 @@ func NewSession(opts ...SessionOption) *Session {
 		o(&cfg)
 	}
 	return &Session{
-		pages:    make(map[string]*bonk.Page),
-		routes:   make(map[string]func()),
-		overlays: make(map[string]*bonk.Locator),
-		cfg:      cfg,
+		pages:     make(map[string]*bonk.Page),
+		routes:    make(map[string]func()),
+		overlays:  make(map[string]*bonk.Locator),
+		snapshots: make(map[string][]*bonk.AXNode),
+		cfg:       cfg,
 	}
 }
 

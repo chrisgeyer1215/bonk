@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func TestWithContextTimeout(t *testing.T) {

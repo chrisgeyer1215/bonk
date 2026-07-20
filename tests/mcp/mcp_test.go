@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	bonkmcp "github.com/joakimcarlsson/bonk/mcp"
+	bonkmcp "github.com/chrisgeyer1215/bonk/mcp"
 	"github.com/mark3labs/mcp-go/client"
 	"github.com/mark3labs/mcp-go/mcp"
 )

@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/joakimcarlsson/bonk/rpc"
-	"github.com/joakimcarlsson/bonk/transport"
+	"github.com/chrisgeyer1215/bonk/rpc"
+	"github.com/chrisgeyer1215/bonk/transport"
 )
 
 var defaultChromeFlags = []string{

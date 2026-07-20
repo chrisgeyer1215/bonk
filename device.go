@@ -1,6 +1,6 @@
 package bonk
 
-import "github.com/joakimcarlsson/bonk/proto"
+import "github.com/chrisgeyer1215/bonk/proto"
 
 // Device describes a device profile for emulation.
 type Device struct {

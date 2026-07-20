@@ -18,7 +18,7 @@ A fast, stealth-first browser automation library for Go. Direct Chrome DevTools 
 ## Install
 
 ```bash
-go get github.com/joakimcarlsson/bonk
+go get github.com/chrisgeyer1215/bonk
 ```
 
 ## Quick Example
@@ -30,7 +30,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func main() {

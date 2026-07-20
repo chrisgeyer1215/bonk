@@ -8,7 +8,7 @@
 ## Install
 
 ```bash
-go get github.com/joakimcarlsson/bonk
+go get github.com/chrisgeyer1215/bonk
 ```
 
 ## Chrome Discovery
@@ -34,7 +34,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/joakimcarlsson/bonk"
+	"github.com/chrisgeyer1215/bonk"
 )
 
 func main() {
